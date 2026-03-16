@@ -2,3 +2,5 @@ fastapi
 uvicorn[standard]
 pytest
 httpx
+pdfplumber==0.11.0
+

@@ -1,0 +1,8 @@
+##[pylyzer] failed /home/ricky/dir/patronus/app/services/pdf_parser.py 1773512212 2204
+.___v_desugar_1: Never
+.exists: Never
+.pdfplumber: Never
+
+.parse_pdf: (file_path: Str) -> global::GenericList
+.extract_tables: (file_path: Str) -> global::GenericList
+.parse_full_pdf: Never
